@@ -1,0 +1,45 @@
+{
+    "project_name": "Book Recommender",
+    "dataset": "CMU Book Summary Dataset",
+    "number_of_books": 13278,
+    "tfidf_shape": [
+        13278,
+        50000
+    ],
+    "svd_shape": [
+        13278,
+        200
+    ],
+    "tfidf_parameters": {
+        "analyzer": "word",
+        "binary": false,
+        "decode_error": "strict",
+        "dtype": "<class 'numpy.float64'>",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 0.85,
+        "max_features": 50000,
+        "min_df": 3,
+        "ngram_range": "(1, 2)",
+        "norm": "l2",
+        "preprocessor": null,
+        "smooth_idf": true,
+        "stop_words": "english",
+        "strip_accents": null,
+        "sublinear_tf": true,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+    },
+    "clustering": {
+        "algorithm": "KMeans",
+        "n_clusters": 30,
+        "random_state": 42
+    },
+    "recommendation": {
+        "representation": "TF-IDF",
+        "similarity": "cosine_similarity"
+    }
+}

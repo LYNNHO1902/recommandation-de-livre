@@ -1,0 +1,16 @@
+
+services:
+  bookmind:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bookmind-app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./app:/workspace/app
+      - ./Book_Recommender/data:/workspace/data
+      - ./Book_Recommender/artifacts:/workspace/artifacts
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
